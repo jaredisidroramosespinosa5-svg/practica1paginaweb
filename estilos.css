@@ -1,0 +1,38 @@
+body{
+
+    font-family: 'Courier New', Courier, monospace;
+
+
+
+}
+
+.item{
+
+    background-color: tomato;
+    width: 100px;
+    height: 100px;
+    margin: 20px;
+    transition: background-color 2s;
+    clip-path: circle(250% at center);
+    transition-property:  clip-path;
+
+}
+
+/*activadores o disparadores */
+/* :hover, :active, :target , :focus*/
+
+.item:hover{
+
+    background-color: steelblue;
+    transition: background-color 3s;
+    /*width: 500px;*/
+    clip-path: circle(50% at left );
+    width: 400px;
+    height: 400px;
+}
+.contenedor:hover.item{
+
+    transition-timing-function: ease-in;
+    tran
+
+}
